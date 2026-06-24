@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Saree Collection – Timeless Indian Elegance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+/* ===== CSS VARIABLES ===== */
+:root {
+  --rose-gold: #C9956B;
+  --deep-rose: #9B4B6B;
+  --blush: #F2C4CE;
+  --cream: #FDF6F0;
+  --ivory: #FAF0E6;
+  --white: #FFFFFF;
+  --charcoal: #2C2022;
+  --muted: #7A5C62;
+  --glass: rgba(255,255,255,0.12);
+  --glass-border: rgba(255,255,255,0.25);
+  --shadow-soft: 0 8px 32px rgba(155,75,107,0.12);
+  --shadow-medium: 0 16px 48px rgba(155,75,107,0.18);
+  --shadow-deep: 0 24px 64px rgba(155,75,107,0.25);
+  --gradient-main: linear-gradient(135deg, #9B4B6B 0%, #C9956B 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(44,32,34,0.7) 0%, rgba(155,75,107,0.55) 60%, rgba(201,149,107,0.35) 100%);
+  --gradient-pink: linear-gradient(135deg, #F2C4CE 0%, #FDF6F0 100%);
+  --ff-display: 'Playfair Display', Georgia, serif;
+  --ff-body: 'Poppins', sans-serif;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--ff-body);
+  background: var(--ivory);
+  color: var(--charcoal);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+img { display: block; width: 100%; object-fit: cover; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===== LOADER ===== */
+#loader {
+  position: fixed; inset: 0; z-index: 9999;
+  background: var(--charcoal);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+#loader.hidden { opacity: 0; visibility: hidden; }
+.loader-logo {
+  font-family: var(--ff-display);
+  color: var(--rose-gold);
+  font-size: 2rem;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+  animation: fadeInUp 1s ease forwards;
+}
+.loader-bar {
+  width: 200px; height: 3px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.loader-fill {
+  height: 100%;
+  background: var(--gradient-main);
+  border-radius: 2px;
+  animation: loadFill 2s ease forwards;
+}
+@keyframes loadFill { from { width: 0; } to { width: 100%; } }
+
+/* ===== SCROLL TO TOP ===== */
+#scrollTop {
+  position: fixed; bottom: 100px; right: 24px; z-index: 900;
+  width: 44px; height: 44px;
+  background: var(--gradient-main);
+  border: none; border-radius: 50%;
+  color: white; font-size: 1rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--shadow-soft);
+  opacity: 0; transform: translateY(20px);
+  transition: var(--transition);
+}
+#scrollTop.visible { opacity: 1; transform: translateY(0); }
+#scrollTop:hover { transform: translateY(-4px); box-shadow: var(--shadow-medium); }
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed; bottom: 24px; right: 24px; z-index: 900;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 1.6rem;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+  transition: var(--transition);
+  animation: pulse 2.5s infinite;
+}
+.whatsapp-float:hover { transform: scale(1.12) translateY(-4px); box-shadow: 0 8px 32px rgba(37,211,102,0.55); animation: none; }
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 4px 40px rgba(37,211,102,0.7), 0 0 0 10px rgba(37,211,102,0.1); }
+}
+
+/* ===== HEADER ===== */
+header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 800;
+  background: rgba(44,32,34,0.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--glass-border);
+  transition: var(--transition);
+}
+header.scrolled {
+  background: rgba(44,32,34,0.97);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+}
+.header-inner {
+  max-width: 1280px; margin: 0 auto;
+  padding: 0 24px;
+  height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo {
+  display: flex; align-items: center; gap: 10px;
+}
+.logo-icon {
+  width: 40px; height: 40px;
+  background: var(--gradient-main);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; color: white;
+}
+.logo-text {
+  font-family: var(--ff-display);
+  color: var(--white);
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+.logo-text span { color: var(--rose-gold); }
+.logo-sub {
+  font-family: var(--ff-body);
+  font-size: 0.6rem;
+  letter-spacing: 3px;
+  color: var(--blush);
+  text-transform: uppercase;
+  display: block;
+}
+nav { display: flex; align-items: center; gap: 4px; }
+nav a {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  color: rgba(255,255,255,0.8);
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: var(--transition);
+  position: relative;
+}
+nav a::after {
+  content: '';
+  position: absolute; bottom: 4px; left: 50%; right: 50%;
+  height: 1.5px;
+  background: var(--rose-gold);
+  transition: var(--transition);
+  border-radius: 1px;
+}
+nav a:hover { color: var(--white); }
+nav a:hover::after { left: 12px; right: 12px; }
+.nav-cta {
+  background: var(--gradient-main) !important;
+  color: white !important;
+  padding: 8px 18px !important;
+  border-radius: 24px !important;
+  margin-left: 8px;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(155,75,107,0.4);
+}
+.nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(155,75,107,0.5); }
+.nav-cta::after { display: none !important; }
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 4px;
+  background: none; border: none;
+}
+.hamburger span {
+  display: block; width: 24px; height: 2px;
+  background: white; border-radius: 2px;
+  transition: var(--transition);
+}
+.hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.mobile-menu {
+  position: fixed; top: 72px; left: 0; right: 0;
+  background: rgba(44,32,34,0.98);
+  backdrop-filter: blur(20px);
+  padding: 20px 24px;
+  display: none; flex-direction: column; gap: 4px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  transform: translateY(-100%);
+  transition: transform 0.4s ease;
+}
+.mobile-menu.open { transform: translateY(0); }
+.mobile-menu a {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: var(--transition);
+}
+.mobile-menu a:hover { background: rgba(201,149,107,0.15); color: var(--rose-gold); }
+
+/* ===== SECTION BASE ===== */
+section { overflow: hidden; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.section-pad { padding: 96px 0; }
+.section-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--rose-gold);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: var(--ff-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--charcoal);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.section-title em { color: var(--deep-rose); font-style: italic; }
+.section-sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+  max-width: 560px;
+  line-height: 1.8;
+}
+.text-center { text-align: center; }
+.text-center .section-sub { margin: 0 auto; }
+
+/* ===== FADE IN ANIMATION ===== */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 32px;
+  border-radius: 32px;
+  font-family: var(--ff-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: none;
+  transition: var(--transition);
+}
+.btn-primary {
+  background: var(--gradient-main);
+  color: white;
+  box-shadow: 0 6px 24px rgba(155,75,107,0.4);
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(155,75,107,0.5);
+}
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 1.5px solid rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+}
+.btn-outline:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: white;
+  transform: translateY(-3px);
+}
+.btn-rose {
+  background: var(--gradient-main);
+  color: white;
+  box-shadow: 0 4px 16px rgba(155,75,107,0.3);
+}
+.btn-rose:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(155,75,107,0.45); }
+.btn-sm { padding: 10px 22px; font-size: 0.8rem; }
+
+/* ===== HERO ===== */
+#home {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center;
+  background: var(--charcoal);
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1800&auto=format&fit=crop&q=85');
+  background-size: cover;
+  background-position: center top;
+  transform: scale(1.05);
+  animation: heroZoom 8s ease-out forwards;
+}
+@keyframes heroZoom {
+  from { transform: scale(1.05); }
+  to { transform: scale(1); }
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: var(--gradient-hero);
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1280px; margin: 0 auto;
+  padding: 120px 24px 80px;
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center; gap: 60px;
+}
+.hero-left { animation: fadeInLeft 1s 0.3s ease both; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 8px 18px;
+  border-radius: 24px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blush);
+  margin-bottom: 24px;
+  backdrop-filter: blur(10px);
+}
+.hero-badge i { color: var(--rose-gold); }
+.hero-title {
+  font-family: var(--ff-display);
+  font-size: clamp(2.5rem, 5vw, 4.2rem);
+  color: white;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+.hero-title em { color: var(--blush); font-style: italic; }
+.hero-desc {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.8;
+  max-width: 500px;
+  margin-bottom: 40px;
+}
+.hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+.hero-stat-num {
+  font-family: var(--ff-display);
+  font-size: 2rem; font-weight: 700;
+  color: var(--rose-gold);
+}
+.hero-stat-label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.65);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.hero-right { animation: fadeInRight 1s 0.5s ease both; }
+.hero-img-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 12px;
+}
+.hero-img-item {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  border: 2px solid rgba(255,255,255,0.15);
+  transition: transform 0.4s ease;
+}
+.hero-img-item:hover { transform: scale(1.03); }
+.hero-img-item:nth-child(1) { grid-row: span 2; height: 380px; }
+.hero-img-item:nth-child(2) { height: 180px; }
+.hero-img-item:nth-child(3) { height: 188px; }
+.hero-img-item img { height: 100%; }
+@keyframes fadeInLeft { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ===== SCROLL INDICATOR ===== */
+.scroll-indicator {
+  position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+  z-index: 2;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+  animation: bounce 2s infinite;
+}
+.scroll-indicator i { font-size: 1.2rem; }
+@keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-8px); } }
+
+/* ===== WHY CHOOSE US ===== */
+#why { background: var(--white); }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 60px;
+}
+.why-card {
+  background: var(--cream);
+  border-radius: 20px;
+  padding: 36px 24px;
+  text-align: center;
+  border: 1px solid rgba(201,149,107,0.15);
+  transition: var(--transition);
+  cursor: default;
+}
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-medium);
+  border-color: var(--rose-gold);
+}
+.why-icon {
+  width: 72px; height: 72px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #FDF6F0, #F2C4CE);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem; color: var(--deep-rose);
+  transition: var(--transition);
+  border: 2px solid rgba(201,149,107,0.2);
+}
+.why-card:hover .why-icon {
+  background: var(--gradient-main);
+  color: white;
+  transform: scale(1.1);
+  border-color: transparent;
+}
+.why-card h3 {
+  font-family: var(--ff-display);
+  font-size: 1.05rem; font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+}
+.why-card p { font-size: 0.83rem; color: var(--muted); line-height: 1.7; }
+
+/* ===== CATEGORIES ===== */
+#categories { background: var(--ivory); }
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 60px;
+}
+.cat-card {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  height: 340px;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+.cat-card:hover { box-shadow: var(--shadow-deep); transform: translateY(-6px); }
+.cat-img {
+  position: absolute; inset: 0;
+  transition: transform 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+.cat-img img { height: 100%; }
+.cat-card:hover .cat-img { transform: scale(1.1); }
+.cat-base-info {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(44,32,34,0.85) 0%, transparent 100%);
+  transition: opacity 0.4s ease;
+}
+.cat-card:hover .cat-base-info { opacity: 0; }
+.cat-base-info h3 {
+  font-family: var(--ff-display);
+  color: white; font-size: 1.2rem; font-weight: 600;
+}
+.cat-base-info p { color: rgba(255,255,255,0.7); font-size: 0.8rem; }
+.cat-hover-info {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(44,32,34,0.92) 0%, rgba(44,32,34,0.6) 100%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 28px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.cat-card:hover .cat-hover-info { opacity: 1; transform: translateY(0); }
+.cat-hover-info h3 {
+  font-family: var(--ff-display);
+  color: white; font-size: 1.3rem; margin-bottom: 6px;
+}
+.cat-fabric {
+  font-size: 0.75rem; color: var(--blush);
+  text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;
+}
+.cat-hover-info p { font-size: 0.82rem; color: rgba(255,255,255,0.8); margin-bottom: 8px; }
+.cat-price {
+  font-size: 0.9rem; font-weight: 600; color: var(--rose-gold);
+  margin-bottom: 16px;
+}
+.cat-hover-info .btn { font-size: 0.78rem; padding: 10px 20px; }
+
+/* ===== FEATURED ===== */
+#featured { background: var(--white); }
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 60px;
+}
+.product-card {
+  background: var(--cream);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: var(--transition);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(201,149,107,0.1);
+}
+.product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-deep); }
+.product-img-wrap {
+  position: relative; height: 300px; overflow: hidden;
+}
+.product-img-wrap img { height: 100%; transition: transform 0.6s ease; }
+.product-card:hover .product-img-wrap img { transform: scale(1.08); }
+.product-badge {
+  position: absolute; top: 16px; left: 16px;
+  background: var(--gradient-main); color: white;
+  font-size: 0.7rem; font-weight: 700;
+  padding: 4px 12px; border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+.product-quick-view {
+  position: absolute; bottom: 16px; right: 16px;
+  background: rgba(255,255,255,0.92);
+  border: none; border-radius: 8px;
+  padding: 8px 16px; font-size: 0.78rem; font-weight: 600;
+  color: var(--deep-rose); cursor: pointer;
+  transform: translateY(8px); opacity: 0;
+  transition: var(--transition);
+  font-family: var(--ff-body);
+}
+.product-card:hover .product-quick-view { opacity: 1; transform: translateY(0); }
+.product-quick-view:hover { background: var(--deep-rose); color: white; }
+.product-info { padding: 20px; }
+.product-info h3 {
+  font-family: var(--ff-display);
+  font-size: 1rem; font-weight: 600;
+  color: var(--charcoal); margin-bottom: 6px;
+}
+.product-meta { display: flex; justify-content: space-between; align-items: center; }
+.product-price {
+  font-size: 1.1rem; font-weight: 700; color: var(--deep-rose);
+}
+.product-price .original {
+  font-size: 0.8rem; text-decoration: line-through;
+  color: var(--muted); font-weight: 400; margin-left: 6px;
+}
+.stars { color: #F4A022; font-size: 0.78rem; }
+.stars span { color: var(--muted); font-size: 0.72rem; margin-left: 4px; }
+
+/* ===== CAROUSEL / TRENDING ===== */
+#trending { background: var(--charcoal); overflow: hidden; }
+#trending .section-title { color: var(--white); }
+#trending .section-tag { color: var(--blush); }
+#trending .section-sub { color: rgba(255,255,255,0.6); }
+.carousel-wrap { position: relative; margin-top: 60px; overflow: hidden; }
+.carousel-track {
+  display: flex; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+.carousel-slide {
+  min-width: 300px; flex: 0 0 300px;
+  margin-right: 20px;
+  border-radius: 20px; overflow: hidden;
+  height: 400px; position: relative;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.carousel-slide img { height: 100%; transition: transform 0.6s ease; }
+.carousel-slide:hover img { transform: scale(1.05); }
+.carousel-label {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(44,32,34,0.9), transparent);
+  padding: 24px 20px 20px;
+}
+.carousel-label h4 { font-family: var(--ff-display); color: white; font-size: 1.05rem; }
+.carousel-label span { font-size: 0.8rem; color: var(--blush); }
+.carousel-controls {
+  display: flex; justify-content: center; gap: 16px;
+  margin-top: 32px;
+}
+.carousel-btn {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.08);
+  color: white; font-size: 1rem;
+  cursor: pointer; transition: var(--transition);
+  display: flex; align-items: center; justify-content: center;
+}
+.carousel-btn:hover { background: var(--gradient-main); border-color: transparent; }
+
+/* ===== FESTIVAL ===== */
+#festival { background: var(--ivory); }
+.festival-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-top: 60px;
+}
+@media (max-width: 1024px) { .festival-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .festival-grid { grid-template-columns: repeat(2, 1fr); } }
+.festival-card {
+  border-radius: 16px; overflow: hidden;
+  height: 280px; position: relative; cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow-soft);
+}
+.festival-card:hover { transform: scale(1.04); box-shadow: var(--shadow-medium); z-index: 2; }
+.festival-card img { height: 100%; transition: transform 0.5s ease; }
+.festival-card:hover img { transform: scale(1.12); }
+.festival-info {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(44,32,34,0.82) 0%, transparent 60%);
+}
+.festival-info h3 { font-family: var(--ff-display); color: white; font-size: 1rem; font-weight: 600; }
+.festival-info p { font-size: 0.76rem; color: rgba(255,255,255,0.7); }
+.festival-tag {
+  position: absolute; top: 14px; right: 14px;
+  background: var(--gradient-main);
+  color: white; font-size: 0.65rem; font-weight: 700;
+  padding: 4px 10px; border-radius: 20px;
+  letter-spacing: 1px; text-transform: uppercase;
+}
+
+/* ===== TESTIMONIALS ===== */
+#testimonials { background: var(--white); }
+.testimonial-slider { position: relative; margin-top: 60px; overflow: hidden; }
+.testimonial-track { display: flex; transition: transform 0.6s ease; }
+.testi-card {
+  min-width: 360px; flex: 0 0 360px;
+  margin-right: 24px;
+  background: var(--cream);
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid rgba(201,149,107,0.15);
+  transition: var(--transition);
+}
+.testi-card:hover { box-shadow: var(--shadow-medium); border-color: var(--rose-gold); }
+.testi-quote { font-size: 2.5rem; color: var(--rose-gold); line-height: 1; margin-bottom: 16px; }
+.testi-text { font-size: 0.9rem; color: var(--muted); line-height: 1.8; margin-bottom: 24px; font-style: italic; }
+.testi-author { display: flex; align-items: center; gap: 14px; }
+.testi-avatar {
+  width: 52px; height: 52px; border-radius: 50%; overflow: hidden;
+  border: 2px solid var(--rose-gold);
+  flex-shrink: 0;
+}
+.testi-avatar img { height: 100%; }
+.testi-name { font-weight: 600; font-size: 0.9rem; color: var(--charcoal); }
+.testi-loc { font-size: 0.75rem; color: var(--muted); }
+.testi-rating { color: #F4A022; font-size: 0.8rem; margin-top: 2px; }
+.testi-controls {
+  display: flex; justify-content: center; gap: 12px; margin-top: 32px;
+}
+.testi-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: rgba(155,75,107,0.25);
+  cursor: pointer; transition: var(--transition);
+  border: none;
+}
+.testi-dot.active { background: var(--deep-rose); width: 24px; border-radius: 4px; }
+
+/* ===== ABOUT ===== */
+#about { background: var(--ivory); }
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+  margin-top: 0;
+}
+.about-imgs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  position: relative;
+}
+.about-img-item {
+  border-radius: 16px; overflow: hidden;
+  box-shadow: var(--shadow-medium);
+  transition: transform 0.4s ease;
+}
+.about-img-item:hover { transform: scale(1.03); }
+.about-img-item:nth-child(1) { height: 260px; }
+.about-img-item:nth-child(2) { height: 160px; align-self: flex-end; }
+.about-img-item:nth-child(3) { height: 160px; }
+.about-img-item:nth-child(4) { height: 200px; }
+.about-img-item img { height: 100%; }
+.about-badge {
+  position: absolute; bottom: -16px; right: -16px;
+  background: var(--gradient-main);
+  color: white; border-radius: 16px;
+  padding: 20px 24px; text-align: center;
+  box-shadow: var(--shadow-medium);
+}
+.about-badge-num {
+  font-family: var(--ff-display);
+  font-size: 2.2rem; font-weight: 700; display: block;
+}
+.about-badge-label { font-size: 0.72rem; opacity: 0.85; }
+.about-content { }
+.about-list { margin: 28px 0; display: flex; flex-direction: column; gap: 16px; }
+.about-item { display: flex; align-items: flex-start; gap: 14px; }
+.about-item-icon {
+  width: 40px; height: 40px; flex-shrink: 0;
+  background: linear-gradient(135deg, #FDF6F0, #F2C4CE);
+  border-radius: 10px; display: flex; align-items: center; justify-content: center;
+  color: var(--deep-rose); font-size: 1rem;
+  border: 1px solid rgba(201,149,107,0.2);
+}
+.about-item h4 { font-size: 0.9rem; font-weight: 600; color: var(--charcoal); margin-bottom: 2px; }
+.about-item p { font-size: 0.82rem; color: var(--muted); }
+
+/* ===== STATS ===== */
+#stats { background: var(--charcoal); }
+.stats-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+.stat-item { text-align: center; }
+.stat-num {
+  font-family: var(--ff-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700; color: var(--rose-gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.82rem; color: rgba(255,255,255,0.6);
+  text-transform: uppercase; letter-spacing: 2px; margin-top: 8px;
+}
+.stat-divider {
+  width: 40px; height: 2px;
+  background: var(--gradient-main);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+/* ===== NEWSLETTER ===== */
+#newsletter { background: var(--gradient-main); }
+.newsletter-inner { text-align: center; }
+.newsletter-inner .section-tag { color: rgba(255,255,255,0.7); }
+.newsletter-inner .section-title { color: white; }
+.newsletter-inner .section-sub { color: rgba(255,255,255,0.75); margin: 0 auto; }
+.newsletter-form {
+  display: flex; gap: 12px;
+  max-width: 520px; margin: 40px auto 0;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 50px;
+  padding: 8px 8px 8px 24px;
+  backdrop-filter: blur(10px);
+}
+.newsletter-form input {
+  flex: 1;
+  background: none; border: none; outline: none;
+  font-family: var(--ff-body); font-size: 0.9rem;
+  color: white;
+}
+.newsletter-form input::placeholder { color: rgba(255,255,255,0.6); }
+.newsletter-form button {
+  background: white; color: var(--deep-rose);
+  border: none; border-radius: 40px;
+  padding: 12px 28px;
+  font-family: var(--ff-body); font-size: 0.85rem; font-weight: 700;
+  cursor: pointer; transition: var(--transition);
+  white-space: nowrap;
+}
+.newsletter-form button:hover {
+  background: var(--charcoal); color: white;
+  transform: scale(1.04);
+}
+
+/* ===== CONTACT ===== */
+#contact { background: var(--white); }
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; margin-top: 60px;
+}
+.contact-info { }
+.contact-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  margin-bottom: 28px;
+}
+.contact-icon {
+  width: 52px; height: 52px; flex-shrink: 0;
+  background: var(--gradient-pink);
+  border-radius: 14px; display: flex;
+  align-items: center; justify-content: center;
+  color: var(--deep-rose); font-size: 1.1rem;
+  border: 1px solid rgba(201,149,107,0.2);
+}
+.contact-item h4 { font-size: 0.85rem; font-weight: 600; color: var(--charcoal); margin-bottom: 4px; }
+.contact-item p, .contact-item a { font-size: 0.88rem; color: var(--muted); }
+.contact-item a:hover { color: var(--deep-rose); }
+.whatsapp-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #25D366; color: white;
+  padding: 12px 28px; border-radius: 32px;
+  font-weight: 600; font-size: 0.88rem;
+  margin-top: 8px;
+  transition: var(--transition);
+  box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+}
+.whatsapp-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(37,211,102,0.45); }
+.contact-form { }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { margin-bottom: 20px; }
+.form-group label {
+  display: block; font-size: 0.8rem; font-weight: 600;
+  color: var(--charcoal); margin-bottom: 8px; letter-spacing: 0.3px;
+}
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background: var(--cream);
+  border: 1.5px solid rgba(201,149,107,0.2);
+  border-radius: 12px;
+  font-family: var(--ff-body); font-size: 0.88rem;
+  color: var(--charcoal);
+  transition: var(--transition);
+  outline: none;
+  resize: none;
+}
+.form-group input:focus, .form-group textarea:focus {
+  border-color: var(--rose-gold);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(201,149,107,0.1);
+}
+.form-group input.error, .form-group textarea.error { border-color: #e74c3c; }
+.form-error { font-size: 0.75rem; color: #e74c3c; margin-top: 4px; display: none; }
+.form-group.has-error .form-error { display: block; }
+.form-group textarea { height: 120px; }
+.form-success {
+  display: none;
+  background: #d4edda; color: #155724;
+  border-radius: 12px; padding: 16px 20px;
+  font-size: 0.88rem; margin-top: 16px;
+  border: 1px solid #c3e6cb;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #1A1014;
+  color: rgba(255,255,255,0.65);
+}
+.footer-top {
+  padding: 72px 0 48px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand .logo-text { font-size: 1.2rem; }
+.footer-about { font-size: 0.83rem; line-height: 1.8; margin: 16px 0 24px; color: rgba(255,255,255,0.5); }
+.footer-social { display: flex; gap: 10px; }
+.social-btn {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.6);
+  font-size: 0.9rem;
+  transition: var(--transition);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.social-btn:hover { background: var(--gradient-main); color: white; border-color: transparent; transform: translateY(-3px); }
+.footer-col h4 {
+  font-family: var(--ff-display);
+  color: white; font-size: 0.95rem; font-weight: 600;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col ul li a { font-size: 0.82rem; color: rgba(255,255,255,0.5); transition: var(--transition); }
+.footer-col ul li a:hover { color: var(--rose-gold); padding-left: 6px; }
+.footer-contact-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.82rem; }
+.footer-contact-item i { color: var(--rose-gold); margin-top: 2px; flex-shrink: 0; }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 20px 0;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-bottom p { font-size: 0.8rem; }
+.footer-bottom span { color: var(--rose-gold); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-imgs { display: none; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  nav { display: none; }
+  .hamburger { display: flex; }
+  .mobile-menu { display: flex; }
+  .hero-content { padding: 100px 24px 60px; }
+  .hero-stats { flex-direction: column; gap: 16px; }
+  .section-pad { padding: 64px 0; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+  .featured-grid { grid-template-columns: 1fr 1fr; }
+  .testi-card { min-width: 280px; flex: 0 0 280px; }
+  .newsletter-form { flex-direction: column; border-radius: 16px; padding: 12px; }
+  .newsletter-form input { text-align: center; }
+  .newsletter-form button { border-radius: 10px; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+@media (max-width: 480px) {
+  .categories-grid { grid-template-columns: 1fr; }
+  .featured-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .hero-btns { flex-direction: column; }
+  .btn { justify-content: center; }
+}
+/* ===== LIGHTBOX ===== */
+.lightbox {
+  position: fixed; inset: 0; z-index: 10000;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  opacity: 0; visibility: hidden;
+  transition: all 0.35s ease;
+  padding: 40px;
+}
+.lightbox.active { opacity: 1; visibility: visible; }
+.lightbox-content {
+  position: relative;
+  max-width: 800px;
+  max-height: 90vh;
+  width: 100%;
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  transform: scale(0.9) translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1);
+  box-shadow: 0 32px 80px rgba(0,0,0,0.5);
+}
+.lightbox.active .lightbox-content { transform: scale(1) translateY(0); }
+.lightbox-close {
+  position: absolute; top: 16px; right: 16px; z-index: 10;
+  width: 40px; height: 40px;
+  background: rgba(0,0,0,0.5);
+  border: none; border-radius: 50%;
+  color: white; font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex; align-items: center; justify-content: center;
+}
+.lightbox-close:hover { background: var(--deep-rose); transform: rotate(90deg); }
+.lightbox-img-wrap {
+  position: relative;
+  background: var(--charcoal);
+  min-height: 400px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.lightbox-img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.lightbox-info {
+  padding: 40px 32px;
+  display: flex; flex-direction: column;
+  background: var(--cream);
+  overflow-y: auto;
+}
+.lightbox-badge {
+  display: inline-block;
+  font-size: 0.65rem; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: var(--rose-gold);
+  margin-bottom: 8px;
+}
+.lightbox-title {
+  font-family: var(--ff-display);
+  font-size: 1.6rem; font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.lightbox-subtitle {
+  font-size: 0.85rem; color: var(--muted);
+  margin-bottom: 20px;
+}
+.lightbox-details {
+  display: flex; flex-direction: column; gap: 10px;
+  margin-bottom: 24px;
+}
+.lightbox-detail {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px 16px;
+  background: var(--white);
+  border-radius: 12px;
+  border: 1px solid rgba(201,149,107,0.12);
+  transition: var(--transition);
+}
+.lightbox-detail:hover { border-color: var(--rose-gold); box-shadow: var(--shadow-soft); }
+.lightbox-detail-icon {
+  width: 36px; height: 36px; flex-shrink: 0;
+  background: linear-gradient(135deg, #FDF6F0, #F2C4CE);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--deep-rose);
+  font-size: 0.85rem;
+}
+.lightbox-detail-text { }
+.lightbox-detail-text strong { display: block; font-size: 0.78rem; color: var(--charcoal); text-transform: uppercase; letter-spacing: 0.5px; }
+.lightbox-detail-text span { font-size: 0.88rem; color: var(--muted); }
+.lightbox-price {
+  font-family: var(--ff-display);
+  font-size: 1.5rem; font-weight: 700;
+  color: var(--deep-rose);
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(201,149,107,0.15);
+}
+.lightbox-nav-btn {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  color: white; font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 10;
+}
+.lightbox-nav-btn:hover { background: var(--rose-gold); border-color: transparent; transform: translateY(-50%) scale(1.1); }
+.lightbox-nav-btn.prev { left: 24px; }
+.lightbox-nav-btn.next { right: 24px; }
+.lightbox-counter {
+  position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+  background: rgba(0,0,0,0.5);
+  color: white; font-size: 0.75rem;
+  padding: 4px 12px; border-radius: 12px;
+  letter-spacing: 1px;
+  z-index: 5;
+}
+
+@media (max-width: 768px) {
+  .lightbox { padding: 16px; }
+  .lightbox-content { grid-template-columns: 1fr; max-width: 100%; max-height: 85vh; }
+  .lightbox-img-wrap { min-height: 240px; }
+  .lightbox-info { padding: 24px; }
+  .lightbox-title { font-size: 1.3rem; }
+  .lightbox-nav-btn { width: 36px; height: 36px; font-size: 0.85rem; }
+  .lightbox-nav-btn.prev { left: 8px; }
+  .lightbox-nav-btn.next { right: 8px; }
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">✦ Royal Saree Collection ✦</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></button>
+
+<!-- WHATSAPP FLOAT -->
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-nav-btn prev" onclick="lightboxNavigate(-1)" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-content" onclick="event.stopPropagation()" id="lightboxContent">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close"><i class="fas fa-times"></i></button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+    <div class="lightbox-info">
+      <div class="lightbox-badge" id="lightboxBadge"></div>
+      <h3 class="lightbox-title" id="lightboxTitle"></h3>
+      <p class="lightbox-subtitle" id="lightboxSubtitle"></p>
+      <div class="lightbox-details" id="lightboxDetails"></div>
+      <div class="lightbox-price" id="lightboxPrice"></div>
+    </div>
+  </div>
+  <button class="lightbox-nav-btn next" onclick="lightboxNavigate(1)" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+</div>
+<a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- HEADER -->
+<header id="mainHeader">
+  <div class="header-inner">
+    <a href="#home" class="logo">
+      <div class="logo-icon"><i class="fas fa-crown"></i></div>
+      <div class="logo-text">
+        Royal Saree<span> Collection</span>
+        <span class="logo-sub">Timeless Indian Elegance</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Collections</a>
+      <a href="#categories">Categories</a>
+      <a href="#featured">New Arrivals</a>
+      <a href="#featured">Featured</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact Us</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#why" onclick="closeMobile()">Why Choose Us</a>
+  <a href="#categories" onclick="closeMobile()">Categories</a>
+  <a href="#featured" onclick="closeMobile()">Featured Sarees</a>
+  <a href="#trending" onclick="closeMobile()">Trending</a>
+  <a href="#festival" onclick="closeMobile()">Festival Collection</a>
+  <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
+  <a href="#about" onclick="closeMobile()">About Us</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge"><i class="fas fa-star"></i> New Season 2025 Collection</div>
+      <h1 class="hero-title">
+        Celebrate Tradition<br>with <em>Timeless</em><br>Elegance
+      </h1>
+      <p class="hero-desc">Discover our exquisite collection of handcrafted sarees — where centuries of Indian artistry meet contemporary luxury. Each saree tells a story woven in silk, culture, and grace.</p>
+      <div class="hero-btns">
+        <a href="#categories" class="btn btn-primary"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+        <a href="#featured" class="btn btn-outline"><i class="fas fa-gem"></i> Explore Collection</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">10K+</div>
+          <div class="hero-stat-label">Happy Customers</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">500+</div>
+          <div class="hero-stat-label">Saree Designs</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">15+</div>
+          <div class="hero-stat-label">Years of Heritage</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-grid">
+        <div class="hero-img-item">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&auto=format&fit=crop&q=80" alt="Bridal Saree">
+        </div>
+        <div class="hero-img-item">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&auto=format&fit=crop&q=80" alt="Silk Saree">
+        </div>
+        <div class="hero-img-item">
+          <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&auto=format&fit=crop&q=80" alt="Designer Saree">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><i class="fas fa-chevron-down"></i><span>Scroll</span></div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Our Promise</span>
+      <h2 class="section-title">Why Choose <em>Royal Saree</em></h2>
+      <p class="section-sub">We bring you the finest sarees with an unwavering commitment to quality, craftsmanship, and your complete satisfaction.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-icon"><i class="fas fa-gem"></i></div>
+        <h3>Premium Quality Fabrics</h3>
+        <p>Only the finest silks, cottons, and blended fabrics sourced directly from master weavers across India.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon"><i class="fas fa-hands"></i></div>
+        <h3>Handcrafted Designs</h3>
+        <p>Every saree is handcrafted by skilled artisans carrying generations of weaving heritage and cultural pride.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon"><i class="fas fa-tag"></i></div>
+        <h3>Affordable Pricing</h3>
+        <p>Luxury doesn't have to cost a fortune. We bring you authentic, premium sarees at honest, fair prices.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+        <h3>Fast & Safe Delivery</h3>
+        <p>Pan-India delivery with careful packaging so your saree arrives in perfect, pristine condition.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <h3>Dedicated Customer Care</h3>
+        <p>Our saree experts are available 7 days a week to help you find your perfect match and assist with every query.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Explore</span>
+      <h2 class="section-title">Saree <em>Categories</em></h2>
+      <p class="section-sub">From the royal looms of Varanasi to the silk mills of Kanchipuram — explore India's most beloved saree traditions.</p>
+    </div>
+    <div class="categories-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- FEATURED COLLECTION -->
+<section id="featured" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Handpicked</span>
+      <h2 class="section-title">Featured <em>Collection</em></h2>
+      <p class="section-sub">Our curators' selection of this season's most stunning sarees — celebrating craft, color, and elegance.</p>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- TRENDING CAROUSEL -->
+<section id="trending" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Right Now</span>
+      <h2 class="section-title">Trending <em>Sarees</em></h2>
+      <p class="section-sub">The looks every woman is loving this season — from vibrant festivewear to understated everyday silk.</p>
+    </div>
+    <div class="carousel-wrap">
+      <div class="carousel-track" id="carouselTrack"></div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+      <button class="carousel-btn" id="carNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- FESTIVAL COLLECTION -->
+<section id="festival" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Celebrations</span>
+      <h2 class="section-title">Festival <em>Specials</em></h2>
+      <p class="section-sub">Dress like royalty for every occasion — weddings, Diwali, Navratri, Karwa Chauth, and all your cherished celebrations.</p>
+    </div>
+    <div class="festival-grid" id="festivalGrid"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Stories</span>
+      <h2 class="section-title">What Our <em>Customers Say</em></h2>
+      <p class="section-sub">Over 10,000 women across India have found their perfect saree with us. Here are some of their stories.</p>
+    </div>
+    <div class="testimonial-slider">
+      <div class="testimonial-track" id="testiTrack"></div>
+    </div>
+    <div class="testi-controls" id="testiDots"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-imgs fade-up">
+        <div class="about-img-item">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&auto=format&fit=crop&q=80" alt="Saree Craft">
+        </div>
+        <div class="about-img-item">
+          <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&auto=format&fit=crop&q=80" alt="Silk Saree">
+        </div>
+        <div class="about-img-item">
+          <img src="https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=400&auto=format&fit=crop&q=80" alt="Weaving">
+        </div>
+        <div class="about-img-item">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&auto=format&fit=crop&q=80" alt="Collection">
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">15+</span>
+          <span class="about-badge-label">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content fade-up">
+        <span class="section-tag">Our Heritage</span>
+        <h2 class="section-title">Woven with <em>Passion</em>, Worn with Pride</h2>
+        <p class="section-sub">Founded in 2009, Royal Saree Collection began as a small family venture in the heart of Varanasi. Today, we're India's trusted destination for authentic, handcrafted sarees — connecting master weavers with women who appreciate the art of tradition.</p>
+        <div class="about-list">
+          <div class="about-item">
+            <div class="about-item-icon"><i class="fas fa-loom"></i></div>
+            <div>
+              <h4>Direct from Master Weavers</h4>
+              <p>We partner directly with over 200 artisan families across Varanasi, Kanchipuram, and Dharmavaram.</p>
+            </div>
+          </div>
+          <div class="about-item">
+            <div class="about-item-icon"><i class="fas fa-certificate"></i></div>
+            <div>
+              <h4>Authenticity Guaranteed</h4>
+              <p>Every saree comes with a handwoven authenticity certificate ensuring you receive genuine artisanal work.</p>
+            </div>
+          </div>
+          <div class="about-item">
+            <div class="about-item-icon"><i class="fas fa-leaf"></i></div>
+            <div>
+              <h4>Sustainable Practices</h4>
+              <p>We champion natural dyes, zero-waste weaving, and fair wages for every artisan in our network.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-rose"><i class="fas fa-envelope"></i> Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" class="section-pad">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="10000">0</div>
+        <div class="stat-divider"></div>
+        <div class="stat-label">Happy Customers</div>
+      </div>
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="500">0</div>
+        <div class="stat-divider"></div>
+        <div class="stat-label">Saree Designs</div>
+      </div>
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="50">0</div>
+        <div class="stat-divider"></div>
+        <div class="stat-label">Cities Served</div>
+      </div>
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="15">0</div>
+        <div class="stat-divider"></div>
+        <div class="stat-label">Years of Experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter" class="section-pad">
+  <div class="container">
+    <div class="newsletter-inner fade-up">
+      <span class="section-tag">Stay Updated</span>
+      <h2 class="section-title">Join Our Royal <em>Circle</em></h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.75)">Subscribe for exclusive saree drops, festival offers, styling tips, and first access to new collections.</p>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" required>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-pad">
+  <div class="container">
+    <div class="text-center fade-up">
+      <span class="section-tag">Reach Us</span>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+      <p class="section-sub">Have a question, want styling advice, or need help choosing the perfect saree? We're here for you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <h4>Call Us</h4>
+            <a href="tel:+919876543210">+91 98765 43210</a><br>
+            <a href="tel:+919876543211">+91 98765 43211</a>
+            <br>
+            <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn" style="margin-top:12px; display:inline-flex;">
+              <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email Us</h4>
+            <a href="mailto:care@royalsaree.in">care@royalsaree.in</a><br>
+            <a href="mailto:orders@royalsaree.in">orders@royalsaree.in</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Visit Our Store</h4>
+            <p>24, Silk Bazaar Lane, Varanasi,<br>Uttar Pradesh – 221001, India</p>
+            <p style="margin-top:4px; color: var(--rose-gold); font-size:0.82rem;">Mon–Sat: 10am – 8pm &nbsp;|&nbsp; Sun: 11am – 6pm</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form fade-up">
+        <form id="contactForm" onsubmit="handleContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">Full Name</label>
+              <input type="text" id="cName" name="name" placeholder="Your full name">
+              <div class="form-error">Please enter your name.</div>
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email Address</label>
+              <input type="email" id="cEmail" name="email" placeholder="your@email.com">
+              <div class="form-error">Please enter a valid email.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cPhone">Phone Number</label>
+            <input type="tel" id="cPhone" name="phone" placeholder="+91 00000 00000">
+            <div class="form-error">Please enter your phone number.</div>
+          </div>
+          <div class="form-group">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" placeholder="Tell us which saree you're looking for, or any question you have..."></textarea>
+            <div class="form-error">Please write a message.</div>
+          </div>
+          <button type="submit" class="btn btn-rose" style="width:100%; justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Thank you! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><i class="fas fa-crown"></i></div>
+            <div class="logo-text">
+              Royal Saree<span> Collection</span>
+              <span class="logo-sub">Timeless Indian Elegance</span>
+            </div>
+          </div>
+          <p class="footer-about">Since 2009, we have been India's most trusted destination for authentic, handcrafted sarees — connecting master weavers with women who celebrate tradition and elegance.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">All Collections</a></li>
+            <li><a href="#featured">New Arrivals</a></li>
+            <li><a href="#festival">Festival Sarees</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Saree Categories</h4>
+          <ul>
+            <li><a href="#categories">Banarasi Saree</a></li>
+            <li><a href="#categories">Kanjivaram Saree</a></li>
+            <li><a href="#categories">Silk Saree</a></li>
+            <li><a href="#categories">Bridal Saree</a></li>
+            <li><a href="#categories">Designer Saree</a></li>
+            <li><a href="#categories">Cotton Saree</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Support</h4>
+          <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><span>+91 98765 43210</span></div>
+          <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><span>WhatsApp Support</span></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>care@royalsaree.in</span></div>
+          <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Varanasi, UP, India</span></div>
+          <div style="margin-top:16px; font-size:0.8rem; color:rgba(255,255,255,0.4);">
+            <p>Easy Returns &nbsp;·&nbsp; Secure Payments</p>
+            <p style="margin-top:4px;">Authenticity Guaranteed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <p>© 2025 <span>Royal Saree Collection</span>. All rights reserved.</p>
+      <p>Made with <span>♥</span> for every woman who wears her heritage with pride.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ===== DATA =====
+const categories = [
+  { name:"Banarasi Saree", fabric:"Pure Silk Brocade", feature:"Zari goldwork borders, Mughal motifs", price:"₹3,500 – ₹45,000", img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&auto=format&fit=crop&q=80&sat=-10" },
+  { name:"Kanjivaram Saree", fabric:"Temple Silk", feature:"Rich contrast borders, Temple motifs", price:"₹5,000 – ₹80,000", img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&auto=format&fit=crop&q=80" },
+  { name:"Silk Saree", fabric:"Pure Mulberry Silk", feature:"Lustrous drape, vibrant colours", price:"₹2,500 – ₹35,000", img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=600&auto=format&fit=crop&q=80" },
+  { name:"Cotton Saree", fabric:"Handloom Cotton", feature:"Breathable, block-printed patterns", price:"₹800 – ₹6,000", img:"https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=600&auto=format&fit=crop&q=80" },
+  { name:"Chiffon Saree", fabric:"Premium Chiffon", feature:"Feather-light drape, floral prints", price:"₹1,200 – ₹12,000", img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&auto=format&fit=crop&q=80" },
+  { name:"Georgette Saree", fabric:"Georgette", feature:"Sheer texture, excellent fall", price:"₹1,500 – ₹18,000", img:"https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=600&auto=format&fit=crop&q=80" },
+  { name:"Designer Saree", fabric:"Mixed Heritage Fabrics", feature:"Contemporary cuts, runway motifs", price:"₹4,000 – ₹60,000", img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&auto=format&fit=crop&q=80&hue-rotate=30" },
+  { name:"Bridal Saree", fabric:"Royal Silk & Velvet", feature:"Heavy embroidery, heirloom-quality", price:"₹8,000 – ₹1,50,000", img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&auto=format&fit=crop&q=80&sat=20" },
+  { name:"Party Wear Saree", fabric:"Crepe & Jacquard", feature:"Sequin work, ombre dyeing", price:"₹2,000 – ₹25,000", img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=600&auto=format&fit=crop&q=80&hue-rotate=60" },
+  { name:"Printed Saree", fabric:"Modal & Muslin", feature:"Hand-block & digital prints", price:"₹900 – ₹8,000", img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=600&auto=format&fit=crop&q=80" },
+  { name:"Linen Saree", fabric:"Pure Belgian Linen", feature:"Crisp texture, natural weave", price:"₹1,800 – ₹14,000", img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&auto=format&fit=crop&q=80&hue-rotate=120" },
+  { name:"Embroidered Saree", fabric:"Silk with Zardozi", feature:"Hand-embroidered motifs, threadwork", price:"₹5,000 – ₹70,000", img:"https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=600&auto=format&fit=crop&q=80&hue-rotate=150" },
+];
+
+const featured = [
+  { title:"Royal Red Banarasi", price:"₹18,500", orig:"₹22,000", badge:"Bestseller", rating:5, count:214, img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&auto=format&fit=crop&q=80" },
+  { title:"Golden Kanjivaram", price:"₹32,000", orig:"₹38,000", badge:"New Arrival", rating:5, count:98, img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=500&auto=format&fit=crop&q=80" },
+  { title:"Emerald Silk Drape", price:"₹12,500", orig:"₹15,000", badge:"Limited", rating:4, count:67, img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=500&auto=format&fit=crop&q=80" },
+  { title:"Ivory Bridal Silk", price:"₹45,000", orig:"₹55,000", badge:"Bridal Pick", rating:5, count:143, img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&auto=format&fit=crop&q=80" },
+  { title:"Pink Chiffon Garden", price:"₹7,200", orig:"₹9,000", badge:"Trending", rating:4, count:82, img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=500&auto=format&fit=crop&q=80" },
+  { title:"Midnight Blue Zari", price:"₹21,000", orig:"₹26,000", badge:"Festive Edit", rating:5, count:119, img:"https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=500&auto=format&fit=crop&q=80" },
+];
+
+const carouselSlides = [
+  { title:"Scarlet Silk Weave", label:"Varanasi Heritage", img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&auto=format&fit=crop&q=80" },
+  { title:"Champagne Kanjivaram", label:"South Indian Legacy", img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&auto=format&fit=crop&q=80" },
+  { title:"Teal Georgette", label:"Modern Classic", img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&auto=format&fit=crop&q=80" },
+  { title:"Blush Cotton Block", label:"Everyday Elegance", img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&auto=format&fit=crop&q=80" },
+  { title:"Saffron Embroidered", label:"Festive Splendour", img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&auto=format&fit=crop&q=80" },
+  { title:"Olive Linen Drape", label:"Contemporary Craft", img:"https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=400&auto=format&fit=crop&q=80" },
+];
+
+const festivals = [
+  { name:"Bridal Collection", desc:"Timeless wedding reds & golds", tag:"Wedding", img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&auto=format&fit=crop&q=80" },
+  { name:"Diwali Glam", desc:"Luminous sarees for the festival of lights", tag:"Diwali", img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&auto=format&fit=crop&q=80" },
+  { name:"Navratri Colours", desc:"Nine days, nine vibrant hues", tag:"Navratri", img:"https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=400&auto=format&fit=crop&q=80" },
+  { name:"Karwa Chauth", desc:"Elegant reds for the sacred day", tag:"K. Chauth", img:"https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&auto=format&fit=crop&q=80" },
+  { name:"Puja & Pooja", desc:"Auspicious silks for divine occasions", tag:"Festive", img:"https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&auto=format&fit=crop&q=80" },
+];
+
+const testimonials = [
+  { name:"Priya Sharma", loc:"Delhi", text:"I ordered a Banarasi saree for my sister's wedding and received something absolutely breathtaking. The zari work was so delicate — everyone at the ceremony asked where it was from!", rating:5, img:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80" },
+  { name:"Meera Krishnan", loc:"Chennai", text:"The Kanjivaram I ordered arrived beautifully packaged with an authenticity certificate. The silk quality is unlike anything I've seen on other sites. Royal Saree is now my go-to forever.", rating:5, img:"https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=100&auto=format&fit=crop&q=80" },
+  { name:"Anjali Verma", loc:"Mumbai", text:"Outstanding customer service! I described the look I wanted over WhatsApp and they curated three perfect options. Delivery was fast and the saree was even more beautiful in person.", rating:5, img:"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" },
+  { name:"Sunita Patel", loc:"Ahmedabad", text:"Ordered a Navratri collection piece and it was everything I dreamed of. The vibrant colours photograph so well. My social media was flooded with compliments!", rating:4, img:"https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&auto=format&fit=crop&q=80" },
+  { name:"Kavya Nair", loc:"Bangalore", text:"I was nervous about ordering such an expensive bridal saree online, but the team video-called me to show the fabric texture and drape. I felt fully confident. Worth every rupee.", rating:5, img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80" },
+];
+
+// ===== RENDER CATEGORIES =====
+function renderCategories() {
+  const grid = document.getElementById('catGrid');
+  categories.forEach(cat => {
+    grid.innerHTML += `
+    <div class="cat-card fade-up">
+      <div class="cat-img"><img src="${cat.img}" alt="${cat.name}" loading="lazy"></div>
+      <div class="cat-base-info">
+        <h3>${cat.name}</h3>
+        <p>${cat.fabric}</p>
+      </div>
+      <div class="cat-hover-info">
+        <h3>${cat.name}</h3>
+        <div class="cat-fabric">${cat.fabric}</div>
+        <p>${cat.feature}</p>
+        <div class="cat-price">${cat.price}</div>
+        <a href="#contact" class="btn btn-rose btn-sm">View Collection</a>
+      </div>
+    </div>`;
+  });
+}
+
+// ===== RENDER FEATURED =====
+function renderFeatured() {
+  const grid = document.getElementById('featuredGrid');
+  featured.forEach((p, idx) => {
+    const stars = '★'.repeat(p.rating) + '☆'.repeat(5 - p.rating);
+    grid.innerHTML += `
+    <div class="product-card fade-up" data-idx="${idx}">
+      <div class="product-img-wrap">
+        <img src="${p.img}" alt="${p.title}" loading="lazy">
+        <span class="product-badge">${p.badge}</span>
+        <button class="product-quick-view" onclick="event.stopPropagation(); openLightbox(categories.length + ${idx})">Quick View</button>
+      </div>
+      <div class="product-info">
+        <h3>${p.title}</h3>
+        <div class="product-meta">
+          <div class="product-price">${p.price} <span class="original">${p.orig}</span></div>
+          <div class="stars">${stars} <span>(${p.count})</span></div>
+        </div>
+      </div>
+    </div>`;
+  });
+}
+
+// ===== RENDER CAROUSEL =====
+function renderCarousel() {
+  const track = document.getElementById('carouselTrack');
+  [...carouselSlides, ...carouselSlides].forEach(s => {
+    track.innerHTML += `
+    <div class="carousel-slide">
+      <img src="${s.img}" alt="${s.title}" loading="lazy">
+      <div class="carousel-label">
+        <h4>${s.title}</h4>
+        <span>${s.label}</span>
+      </div>
+    </div>`;
+  });
+}
+
+// ===== CAROUSEL LOGIC =====
+let carIdx = 0;
+let carAuto;
+function moveCarousel(dir) {
+  const track = document.getElementById('carouselTrack');
+  const slideW = 320;
+  const total = carouselSlides.length;
+  carIdx += dir;
+  if (carIdx < 0) carIdx = total - 1;
+  if (carIdx >= total) carIdx = 0;
+  track.style.transform = `translateX(-${carIdx * slideW}px)`;
+}
+function startCarAuto() {
+  carAuto = setInterval(() => moveCarousel(1), 3000);
+}
+document.getElementById('carPrev').onclick = () => { clearInterval(carAuto); moveCarousel(-1); startCarAuto(); };
+document.getElementById('carNext').onclick = () => { clearInterval(carAuto); moveCarousel(1); startCarAuto(); };
+
+// ===== RENDER FESTIVALS =====
+function renderFestivals() {
+  const grid = document.getElementById('festivalGrid');
+  festivals.forEach(f => {
+    grid.innerHTML += `
+    <div class="festival-card fade-up">
+      <img src="${f.img}" alt="${f.name}" loading="lazy">
+      <span class="festival-tag">${f.tag}</span>
+      <div class="festival-info">
+        <h3>${f.name}</h3>
+        <p>${f.desc}</p>
+      </div>
+    </div>`;
+  });
+}
+
+// ===== RENDER TESTIMONIALS =====
+let testiIdx = 0;
+let testiAuto;
+function renderTestimonials() {
+  const track = document.getElementById('testiTrack');
+  const dots = document.getElementById('testiDots');
+  testimonials.forEach((t, i) => {
+    const stars = '★'.repeat(t.rating) + '☆'.repeat(5 - t.rating);
+    track.innerHTML += `
+    <div class="testi-card">
+      <div class="testi-quote">"</div>
+      <p class="testi-text">${t.text}</p>
+      <div class="testi-author">
+        <div class="testi-avatar"><img src="${t.img}" alt="${t.name}" loading="lazy"></div>
+        <div>
+          <div class="testi-name">${t.name}</div>
+          <div class="testi-loc">${t.loc}</div>
+          <div class="testi-rating">${stars}</div>
+        </div>
+      </div>
+    </div>`;
+    const dot = document.createElement('button');
+    dot.className = 'testi-dot' + (i===0?' active':'');
+    dot.onclick = () => goTesti(i);
+    dots.appendChild(dot);
+  });
+}
+function goTesti(idx) {
+  testiIdx = idx;
+  const slideW = 384;
+  document.getElementById('testiTrack').style.transform = `translateX(-${idx * slideW}px)`;
+  document.querySelectorAll('.testi-dot').forEach((d, i) => d.classList.toggle('active', i===idx));
+}
+function startTestiAuto() {
+  testiAuto = setInterval(() => { goTesti((testiIdx + 1) % testimonials.length); }, 4000);
+}
+
+// ===== NAVBAR SCROLL =====
+const header = document.getElementById('mainHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+// ===== MOBILE MENU =====
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.onclick = () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('open');
+};
+function closeMobile() {
+  hamburger.classList.remove('active');
+  mobileMenu.classList.remove('open');
+}
+
+// ===== SCROLL ANIMATIONS =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+function observeAll() {
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+}
+
+// ===== COUNTER ANIMATION =====
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounters();
+      statsObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+
+function animateCounters() {
+  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+    const target = +el.dataset.target;
+    const duration = 2000;
+    const start = Date.now();
+    const update = () => {
+      const elapsed = Date.now() - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      const value = Math.round(ease * target);
+      if (target >= 1000) {
+        el.textContent = value.toLocaleString('en-IN') + '+';
+      } else {
+        el.textContent = value + '+';
+      }
+      if (progress < 1) requestAnimationFrame(update);
+    };
+    requestAnimationFrame(update);
+  });
+}
+
+const statsSection = document.getElementById('stats');
+statsObserver.observe(statsSection);
+
+// ===== NEWSLETTER =====
+function handleNewsletter(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Subscribed!';
+  btn.style.background = '#c3e6cb';
+  btn.style.color = '#155724';
+  setTimeout(() => { btn.innerHTML = '<i class="fas fa-paper-plane"></i> Subscribe'; btn.style.background = ''; btn.style.color = ''; }, 3000);
+}
+
+// ===== CONTACT FORM =====
+function handleContact(e) {
+  e.preventDefault();
+  const fields = [
+    { id:'cName', check: v => v.trim().length >= 2 },
+    { id:'cEmail', check: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) },
+    { id:'cPhone', check: v => v.trim().length >= 7 },
+    { id:'cMessage', check: v => v.trim().length >= 10 },
+  ];
+  let valid = true;
+  fields.forEach(f => {
+    const el = document.getElementById(f.id);
+    const group = el.closest('.form-group');
+    const ok = f.check(el.value);
+    group.classList.toggle('has-error', !ok);
+    el.classList.toggle('error', !ok);
+    if (!ok) valid = false;
+  });
+  if (valid) {
+    document.getElementById('formSuccess').style.display = 'block';
+    e.target.reset();
+    setTimeout(() => { document.getElementById('formSuccess').style.display = 'none'; }, 5000);
+  }
+}
+
+// ===== LOADER =====
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('hidden');
+  }, 2200);
+});
+
+// ===== LIGHTBOX =====
+const lightboxItems = [];
+
+// Build lightbox items from all data sources
+categories.forEach(cat => {
+  lightboxItems.push({
+    img: cat.img,
+    title: cat.name,
+    badge: 'Collection',
+    subtitle: cat.fabric,
+    details: [
+      { icon: 'fa-gem', label: 'Feature', value: cat.feature },
+      { icon: 'fa-indian-rupee-sign', label: 'Price Range', value: cat.price },
+    ],
+    price: cat.price,
+  });
+});
+featured.forEach(p => {
+  lightboxItems.push({
+    img: p.img,
+    title: p.title,
+    badge: p.badge,
+    subtitle: p.title.includes('Silk') ? 'Pure Silk' : 'Premium Fabric',
+    details: [
+      { icon: 'fa-star', label: 'Rating', value: `${'★'.repeat(p.rating)}${'☆'.repeat(5-p.rating)} (${p.count} reviews)` },
+    ],
+    price: p.price,
+    origPrice: p.orig,
+  });
+});
+festivals.forEach(f => {
+  lightboxItems.push({
+    img: f.img,
+    title: f.name,
+    badge: f.tag,
+    subtitle: f.desc,
+    details: [],
+    price: '',
+  });
+});
+carouselSlides.forEach(s => {
+  lightboxItems.push({
+    img: s.img,
+    title: s.title,
+    badge: 'Trending',
+    subtitle: s.label,
+    details: [],
+    price: '',
+  });
+});
+
+let currentLightboxIdx = 0;
+
+function openLightbox(idx) {
+  if (idx < 0 || idx >= lightboxItems.length) return;
+  currentLightboxIdx = idx;
+  const item = lightboxItems[idx];
+  if (!item) return;
+
+  const imgEl = document.getElementById('lightboxImg');
+  imgEl.src = item.img.replace(/w=\d+/, 'w=800');
+  imgEl.alt = item.title;
+  imgEl.style.transform = 'scale(1.1)';
+  setTimeout(() => { imgEl.style.transform = 'scale(1)'; }, 50);
+
+  document.getElementById('lightboxBadge').textContent = item.badge || '';
+  document.getElementById('lightboxTitle').textContent = item.title;
+  document.getElementById('lightboxSubtitle').textContent = item.subtitle || '';
+  document.getElementById('lightboxCounter').textContent = `${idx + 1} / ${lightboxItems.length}`;
+
+  const detailsEl = document.getElementById('lightboxDetails');
+  detailsEl.innerHTML = '';
+  item.details.forEach(d => {
+    detailsEl.innerHTML += `
+    <div class="lightbox-detail">
+      <div class="lightbox-detail-icon"><i class="fas ${d.icon}"></i></div>
+      <div class="lightbox-detail-text">
+        <strong>${d.label}</strong>
+        <span>${d.value}</span>
+      </div>
+    </div>`;
+  });
+
+  const priceEl = document.getElementById('lightboxPrice');
+  if (item.price) {
+    const origHtml = item.origPrice ? ` <span style="font-size:0.9rem;text-decoration:line-through;color:var(--muted);font-weight:400;">${item.origPrice}</span>` : '';
+    priceEl.innerHTML = item.price + origHtml;
+    priceEl.style.display = 'block';
+  } else {
+    priceEl.innerHTML = '';
+    priceEl.style.display = 'none';
+  }
+
+  document.getElementById('lightbox').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox(e) {
+  if (e && e.target !== e.currentTarget) return;
+  document.getElementById('lightbox').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function lightboxNavigate(dir) {
+  const total = lightboxItems.length;
+  currentLightboxIdx = ((currentLightboxIdx + dir) % total + total) % total;
+  openLightbox(currentLightboxIdx);
+}
+
+// Keyboard support for lightbox
+document.addEventListener('keydown', e => {
+  const lb = document.getElementById('lightbox');
+  if (!lb.classList.contains('active')) return;
+  if (e.key === 'Escape') { closeLightbox(); e.preventDefault(); }
+  if (e.key === 'ArrowLeft') { lightboxNavigate(-1); e.preventDefault(); }
+  if (e.key === 'ArrowRight') { lightboxNavigate(1); e.preventDefault(); }
+});
+
+// Touch swipe support for mobile
+let touchStartX = 0;
+document.getElementById('lightbox').addEventListener('touchstart', e => {
+  touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+document.getElementById('lightbox').addEventListener('touchend', e => {
+  const diff = touchStartX - e.changedTouches[0].screenX;
+  if (Math.abs(diff) > 50) {
+    lightboxNavigate(diff > 0 ? 1 : -1);
+  }
+}, { passive: true });
+
+// Attach click handlers to cards
+function initLightboxHandlers() {
+  document.querySelectorAll('.cat-card').forEach((card, i) => {
+    card.addEventListener('click', () => openLightbox(i));
+  });
+  document.querySelectorAll('.product-card').forEach((card, i) => {
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('.product-quick-view')) return;
+      openLightbox(categories.length + i);
+    });
+  });
+  document.querySelectorAll('.festival-card').forEach((card, i) => {
+    card.addEventListener('click', () => openLightbox(categories.length + featured.length + i));
+  });
+  document.querySelectorAll('.carousel-slide').forEach((card, i) => {
+    card.addEventListener('click', () => openLightbox(categories.length + featured.length + festivals.length + i));
+  });
+}
+
+// ===== INIT =====
+renderCategories();
+renderFeatured();
+renderCarousel();
+renderFestivals();
+renderTestimonials();
+initLightboxHandlers();
+startCarAuto();
+startTestiAuto();
+setTimeout(observeAll, 100);
+</script>
+</body>
+</html>
